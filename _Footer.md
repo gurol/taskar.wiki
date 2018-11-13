@@ -1,1 +1,1 @@
-_Originally prepared by Gürol Canbek, September 2016_
+_Originally prepared by Gürol Canbek (C) 2016-2018_
